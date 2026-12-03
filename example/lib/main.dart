@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_add_to_cart_button/flutter_add_to_cart_button.dart';
 
 void main() => runApp(MyApp());
