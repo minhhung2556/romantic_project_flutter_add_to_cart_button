@@ -10,6 +10,8 @@
   * Added widget tests for `AddToCartButton`.
 * **Example**:
   * Migrated to `material_ui`.
+  * Upgraded the Android project (Gradle 9.5.0, Android Gradle Plugin 9.3.1, Kotlin 2.4.20) to build with Flutter 3.50.1.
+  * Refreshed `demo.gif`, recorded on a foldable device (Pixel 9 Pro Fold emulator).
 
 ## [1.2.0] - 18/12/2024
 
