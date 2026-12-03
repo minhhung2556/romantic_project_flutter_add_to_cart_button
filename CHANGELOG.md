@@ -1,3 +1,16 @@
+## [2.0.0] - 04/12/2026
+
+* **Breaking Changes**:
+  * Requires Flutter 3.47.0 or newer and Dart 3.13.0 or newer.
+  * Migrated from `package:flutter/material.dart` to the standalone [`material_ui`](https://pub.dev/packages/material_ui) package, following the [official migration guide](https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui). Apps must depend on `material_ui` (it is pulled in transitively).
+* **Improvements**:
+  * Verified with Flutter 3.50.1 (Dart 3.14.0).
+  * `flutter analyze` reports no issues.
+* **Tests**:
+  * Added widget tests for `AddToCartButton`.
+* **Example**:
+  * Migrated to `material_ui`.
+
 ## [1.2.0] - 18/12/2024
 
 * Upgrade Flutter version.
