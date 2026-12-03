@@ -5,12 +5,13 @@ homepage: https://romanticdeveloper.com
 repository: https://github.com/minhhung2556/romantic_project_flutter_add_to_cart_button
 
 environment:
-  sdk: '>=3.4.3 <4.0.0'
-  flutter: ">=1.17.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.12.0
 
 dev_dependencies:
   flutter_test:
