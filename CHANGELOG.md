@@ -10,6 +10,7 @@
   * Added widget tests for `AddToCartButton`.
 * **Example**:
   * Migrated to `material_ui`.
+  * Simplified the example app and aligned the bundle id to `com.romanticdeveloper.example` on Android and iOS.
   * Upgraded the Android project (Gradle 9.5.0, Android Gradle Plugin 9.3.1, Kotlin 2.4.20) to build with Flutter 3.50.1.
   * Refreshed `demo.gif`, recorded on a foldable device (Pixel 9 Pro Fold emulator).
 
